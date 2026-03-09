@@ -1,0 +1,4 @@
+DB interactivity
+
+1. Driver from client connects to Database
+2. Instead of opening connection for each request, connection pool is used
